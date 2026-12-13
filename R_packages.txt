@@ -1,0 +1,29 @@
+# R 4.3.1 in the recorded original sessions and local verification.
+# Recorded in the original niche or functional marker session logs and verified locally.
+vegan 2.7-1
+permute 0.9-10
+dplyr 1.1.4
+tidyr 1.3.1
+rstatix 0.7.2
+data.table 1.17.8
+
+# Original iCAMP session dependencies. Versions also verified locally.
+iCAMP 1.9.1
+ape 5.8-1
+bigmemory 4.6.4
+bigmemory.sri 0.1.8
+digest 0.6.37
+mgcv 1.9-1
+Matrix 1.6-0
+MASS 7.3-60
+uuid 1.2-1
+nlme 3.1-168
+cluster 2.1.8.1
+Rcpp 1.0.14
+lattice 0.22-7
+
+# Local verification versions without a corresponding historical session entry.
+iNEXT 3.0.1
+labdsv 2.1-0
+R.utils 2.13.0
+DirichletReg 0.7-2
